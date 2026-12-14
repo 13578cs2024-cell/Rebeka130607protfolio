@@ -1,0 +1,149 @@
+.resume-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(30, 22, 51, 0.56);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.resume-modal-card {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-lg);
+  padding: 28px;
+}
+
+.resume-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.resume-eyebrow {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-pink-600);
+  margin-bottom: 4px;
+}
+
+.resume-modal-header h3 {
+  font-size: 1.28rem;
+}
+
+.resume-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-soft);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.resume-modal-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.resume-modal-desc code {
+  background: var(--color-purple-50);
+  color: var(--color-purple-800);
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-size: 0.82rem;
+}
+
+.resume-file-card {
+  background: var(--gradient-soft);
+  border: 1px solid var(--border-pink);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.resume-file-card > .resume-file-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--color-purple-700);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.resume-file-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.resume-file-meta strong {
+  font-size: 0.98rem;
+  word-break: break-word;
+}
+
+.resume-file-meta span {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.resume-file-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.resume-empty-box {
+  border: 1.5px dashed var(--color-purple-300, #c4b5fd);
+  border-radius: var(--radius-md);
+  background: var(--color-purple-50);
+  padding: 26px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  color: var(--color-purple-800);
+}
+
+.resume-empty-box span {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.resume-upload-zone {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.resume-upload-btn {
+  width: 100%;
+}
+
+.resume-error {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #be123c;
+  font-weight: 600;
+}

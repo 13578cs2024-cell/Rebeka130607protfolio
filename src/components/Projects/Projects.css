@@ -1,0 +1,216 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.project-media-wrap {
+  position: relative;
+  padding: 16px 16px 0;
+}
+
+.project-index-badge {
+  position: absolute;
+  top: 26px;
+  right: 26px;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color-purple-800);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.82rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Custom Mini Mockup Visuals */
+.project-visual {
+  border-radius: var(--radius-md);
+  padding: 14px;
+  border: 1px solid rgba(124, 58, 237, 0.14);
+  min-height: 184px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform var(--transition-smooth);
+}
+
+.project-card:hover .project-visual {
+  transform: scale(1.015);
+}
+
+.project-visual-purple {
+  background: linear-gradient(145deg, #ede9fe 0%, #f5f3ff 55%, #fce7f3 100%);
+}
+
+.project-visual-pink {
+  background: linear-gradient(145deg, #fce7f3 0%, #fdf2f8 55%, #ede9fe 100%);
+}
+
+.project-visual-lavender {
+  background: linear-gradient(145deg, #f3e8ff 0%, #ffffff 55%, #fce7f3 100%);
+}
+
+.pv-topbar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 6px 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(124, 58, 237, 0.1);
+}
+
+.pv-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-purple-300, #c4b5fd);
+}
+
+.pv-dot:nth-child(1) {
+  background: #f472b6;
+}
+
+.pv-dot:nth-child(2) {
+  background: #a78bfa;
+}
+
+.pv-dot:nth-child(3) {
+  background: #ddd6fe;
+}
+
+.pv-url {
+  margin-left: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.pv-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.pv-search-bar,
+.pv-fashion-banner {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-purple-800);
+  box-shadow: 0 4px 12px rgba(91, 33, 182, 0.06);
+}
+
+.pv-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+}
+
+.pv-mini-card {
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: 11px;
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  border: 1px solid rgba(124, 58, 237, 0.09);
+}
+
+.pv-mini-card svg {
+  color: var(--color-purple-600);
+}
+
+.project-content {
+  padding: 22px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-status {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-pink-600);
+  background: var(--color-pink-50);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 10px;
+}
+
+.project-content h3 {
+  font-size: 1.18rem;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.project-description {
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+  margin-bottom: 18px;
+  flex: 1;
+}
+
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+
+.project-tech-pill {
+  padding: 5px 11px;
+  border-radius: var(--radius-full);
+  background: var(--color-purple-50);
+  color: var(--color-purple-800);
+  border: 1px solid var(--color-purple-200);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.project-card-footer {
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.project-detail-btn {
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}

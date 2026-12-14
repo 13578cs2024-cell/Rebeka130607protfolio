@@ -1,0 +1,249 @@
+.certificates-toolbar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.certificates-empty-grid,
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.certificate-placeholder-card,
+.certificate-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cert-placeholder-media {
+  height: 165px;
+  background: var(--gradient-soft);
+  border-bottom: 1px dashed var(--border-pink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--color-purple-600);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cert-placeholder-body,
+.certificate-card-body {
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.cert-placeholder-body h3,
+.certificate-card-body h3 {
+  font-size: 1.15rem;
+}
+
+.cert-placeholder-body p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.cert-placeholder-body .btn {
+  align-self: flex-start;
+}
+
+.certificate-thumb-wrap {
+  position: relative;
+  height: 200px;
+  background: var(--gradient-soft);
+  border-bottom: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.certificate-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.certificate-no-image {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--color-purple-700);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cert-preview-btn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--color-purple-800);
+  font-size: 0.8rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+}
+
+.cert-date-pill {
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-purple-50);
+  color: var(--color-purple-800);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.cert-issuer {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.certificate-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* Modal */
+.cert-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(30, 22, 51, 0.55);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cert-modal-card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-lg);
+  padding: 26px;
+}
+
+.cert-lightbox-card {
+  width: 100%;
+  max-width: 780px;
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: var(--shadow-lg);
+}
+
+.cert-lightbox-img {
+  width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  background: var(--bg-soft);
+}
+
+.cert-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.cert-modal-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-soft);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cert-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cert-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.cert-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cert-form-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.cert-form-field input {
+  padding: 10px 13px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(124, 58, 237, 0.22);
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+.cert-form-field input:focus {
+  outline: none;
+  border-color: var(--color-purple-600);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+}
+
+.cert-file-selected {
+  font-size: 0.8rem;
+  color: var(--color-purple-700);
+  font-weight: 500;
+}
+
+.cert-form-error {
+  font-size: 0.85rem;
+  color: #be123c;
+  font-weight: 600;
+}
+
+.cert-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+@media (max-width: 720px) {
+  .certificates-empty-grid,
+  .certificates-grid,
+  .cert-form-row {
+    grid-template-columns: 1fr;
+  }
+}
